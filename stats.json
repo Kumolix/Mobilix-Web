@@ -1,8 +1,24 @@
 {
-  "updated": "2026-11-28T07:56:53Z",
+  "updated": "2026-11-28T20:12:52Z",
   "android": {
     "downloads": 83,
     "releases": [
+      {
+        "tag_name": "APK-1.9.8",
+        "name": "Mobilix Launcher 1.9.8",
+        "published_at": "2026-11-28T18:01:11Z",
+        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/APK-1.9.8",
+        "body": "What's new\n- Online over LAN: ZeroTier is built into the launcher (no extra app): collapsible cards (turn on, connected networks, my networks via ZeroTier Central with a Legacy-account token, connection); auto-join / auto-authorize; only the status, the on/off button and the \"online\" counters refresh on the page (no rebuilding); friends' IPs can be copied; in game a ↘ \"Share IP\" control button and the [ZeroTier] IP: line in chat\n- Launcher updates (Settings → Launcher): Off / Notify / Download\n- Control macros, new launcher icon, links to the website, GitHub (Android / Windows), Telegram and TikTok\n- Minecraft 26.1 / 26.2: LWJGL 3.4.x natives (first from yuyi2439/AndroidLWJGL), built-in OpenAL, tinyfd, JNA from the app, silent JNA fallback, Amethyst-style JVM flags\n- Fixed: games with LWJGL 3.3.x (1.19–1.20.x, Forge 1.20.1: \"Failed to locate library: liblwjgl.so\") now use the working LWJGL 3.3.3\n- Corelix: optimization loader (latest release is downloaded and cached automatically, sha256 checked) as a separate \"Corelix\" section in the version list\n- Crash auto-fix: Fabric messages like \"Mod X requires any 0.9.x version of mod Y\" are recognized; the launcher installs the matching version of Y, or disables X if there is none\n- Minecraft 26.3+ is hidden from the version lists\n",
+        "draft": false,
+        "assets": [
+          {
+            "name": "Mobilix-launcher-v-1.9.8.apk",
+            "size": 42221023,
+            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.8/Mobilix-launcher-v-1.9.8.apk",
+            "download_count": 1
+          }
+        ]
+      },
       {
         "tag_name": "APK-1.9.7.4",
         "name": "Mobilix Launcher 1.9.7.4",
@@ -15,7 +31,7 @@
             "name": "Mobilix-launcher-v-1.9.7.4.apk",
             "size": 42187159,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.7.4/Mobilix-launcher-v-1.9.7.4.apk",
-            "download_count": 13
+            "download_count": 14
           }
         ]
       },
@@ -304,22 +320,6 @@
             "size": 9782305,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/AKP-1.7.0/Mobilix-launcher-v-1.7.0.apk",
             "download_count": 3
-          }
-        ]
-      },
-      {
-        "tag_name": "APK",
-        "name": "Mobilix v1.5.0",
-        "published_at": "2026-10-23T19:52:42Z",
-        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/APK",
-        "body": "EN: First version, that you can download. \r\n1.5.0 - What's new?\r\nMods and Resource packs now have their icons\r\nVersion Dowlander is working now\r\n1.3.5-1.4.3 - What was added?\r\nNew GUI\r\nSettings\r\nVersons\r\n3D skin preview \r\nSkin changer\r\nLog in to Microsoft (it is optional)\r\nLanguage (Ru/En)\r\nAnd a lot of small features\r\n\r\nRU: Первая версия, которую вы можете скачать. \r\n1.5.0 - Что нового?\r\nМоды и пакеты ресурсов теперь имеют свои значки\r\nВерсия Dowlander теперь работает\r\n1.3.5-1.4.3 - Что было добавлено?\r\nНовый графический интерфейс\r\nНастройки\r\nВерсии\r\nПредварительный просмотр скина \r\nИзменение скина\r\nВход через Microsoft (необязательно)\r\nЯзык (Ру/Англ)\r\nИ множество мелких функций",
-        "draft": false,
-        "assets": [
-          {
-            "name": "Mobilix-launcher-v-1.5.0.apk",
-            "size": 6531643,
-            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK/Mobilix-launcher-v-1.5.0.apk",
-            "download_count": 2
           }
         ]
       }
