@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T08:35:01Z",
+  "updated": "2026-12-01T02:22:36Z",
   "android": {
-    "downloads": 87,
+    "downloads": 88,
     "releases": [
       {
         "tag_name": "APK-1.9.8",
@@ -15,7 +15,7 @@
             "name": "Mobilix-launcher-v-1.9.8.apk",
             "size": 42221023,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.8/Mobilix-launcher-v-1.9.8.apk",
-            "download_count": 5
+            "download_count": 6
           }
         ]
       },
@@ -327,6 +327,23 @@
   },
   "win": {
     "downloads": 0,
-    "releases": []
+    "releases": [
+      {
+        "tag_name": "V-1.2.0",
+        "name": "Mobilix Launcher 1.2.0 PC",
+        "published_at": "2026-11-30T20:07:12Z",
+        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-PC/releases/tag/V-1.2.0",
+        "body": "Mobilix Launcher для Windows 1.2.0\r\n\r\n• Лаунчер можно развернуть на весь экран без рамки: клавиша F11 или переключатель в настройках («Лаунчер на весь экран»); повторное нажатие возвращает прежний размер и положение окна\r\n• Ярлыки и запись об установке теперь создаются только для текущей учётной записи Windows (без записи для всех пользователей)\r\n• Перенесён весь функционал из мобильной версии",
+        "draft": false,
+        "assets": [
+          {
+            "name": "Mobilix-Launcher-Setup.exe",
+            "size": 23494144,
+            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-PC/releases/download/V-1.2.0/Mobilix-Launcher-Setup.exe",
+            "download_count": 0
+          }
+        ]
+      }
+    ]
   }
 }
