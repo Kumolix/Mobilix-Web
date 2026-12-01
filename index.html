@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mobilix: Minecraft Java на телефоне и ПК</title>
-<meta name="description" content="Mobilix запускает Minecraft Java на Android без PojavLauncher, а скоро и на Windows. Свой Java-рантайм, каталог модов, автопочинка вылетов, игра по сети с друзьями.">
+<meta name="description" content="Mobilix запускает Minecraft Java на Android без PojavLauncher и на Windows. Моды Modrinth и CurseForge, Fabric, Forge, NeoForge, Quilt, сборки, автопочинка вылетов, игра по сети с друзьями.">
 <meta property="og:title" content="Mobilix: Minecraft Java там, где вы">
-<meta property="og:description" content="Лаунчер Minecraft Java для Android, версия для Windows скоро. Моды, Fabric и Forge, автопочинка вылетов, игра по сети без настройки роутера.">
+<meta property="og:description" content="Лаунчер Minecraft Java для Android и Windows. Моды, Fabric и Forge, сборки, автопочинка вылетов, игра по сети без настройки роутера.">
 <meta property="og:image" content="icon.png">
-<meta name="theme-color" content="#edf6ee">
-<script>try{var t=localStorage.getItem("mx-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(t==="dark")document.querySelector('meta[name=theme-color]').content="#0b1710"}catch(e){}</script>
+<meta name="theme-color" content="#f3f6f4">
+<script>try{var t=localStorage.getItem("mx-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(t==="dark")document.querySelector('meta[name=theme-color]').content="#0a0d0c"}catch(e){}</script>
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,18 +41,18 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 data-i18n="h1">Minecraft Java там, где вы</h1>
-      <p class="lead" data-i18n="lead">Mobilix запускает Minecraft Java на телефоне без PojavLauncher, а скоро и на Windows. Свой Java-рантайм, моды в два касания, игра с друзьями по сети без настройки роутера.</p>
+      <p class="lead" data-i18n="lead">Mobilix запускает Minecraft Java на телефоне без PojavLauncher и на компьютере с Windows. Моды в два касания, сборки, игра с друзьями по сети без настройки роутера.</p>
       <div class="cta" id="cta">
         <a id="dl-android" class="btn primary" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/latest">
           <span class="bt" data-i18n="dl_android">Скачать для Android</span>
           <small id="dl-android-info" data-i18n="dl_android_fallback">APK с GitHub</small>
         </a>
-        <a id="dl-win" class="btn ghost" href="https://github.com/Kumolix/Mobilix-Launcher-PC" aria-disabled="true">
+        <a id="dl-win" class="btn ghost" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases/latest">
           <span class="bt" data-i18n="dl_win">Скачать для Windows</span>
-          <small id="dl-win-info" data-i18n="dl_win_soon">Скоро, .exe</small>
+          <small id="dl-win-info" data-i18n="dl_win_soon">Установщик .exe</small>
         </a>
       </div>
-      <p class="meta"><span data-i18n="req">Android 9 и новее, arm64</span><span id="count" hidden></span></p>
+      <p class="meta"><span data-i18n="req">Android 9 и новее, arm64 · Windows 10 и 11</span><span id="count" hidden></span></p>
     </div>
 
     <div class="stage" aria-hidden="true">
@@ -68,14 +68,14 @@
 <section id="features">
   <div class="wrap">
     <h2 class="t" data-i18n="feat_t">Что умеет Mobilix</h2>
-    <ul class="feats" id="feats"></ul>
+    <div class="bento" id="feats"></div>
   </div>
 </section>
 
 <section id="platforms" class="night">
   <div class="wrap">
     <h2 class="t" data-i18n="pl_t">Один лаунчер, два экрана</h2>
-    <p class="sub" data-i18n="pl_sub">Android уже готов. Версия для компьютера делается отдельным приложением, и вы узнаете о выходе здесь и в Telegram.</p>
+    <p class="sub" data-i18n="pl_sub">Оба приложения уже доступны: тот же стиль и привычки, отдельные сборки для телефона и для компьютера.</p>
     <div class="plats">
       <article class="plat ready">
         <div class="st"><span class="dot"></span><b data-i18n="pl_a_st">Доступно</b></div>
@@ -84,11 +84,11 @@
         <a class="link" id="pl-android" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/latest" data-i18n="pl_a_btn">Скачать APK</a>
         <a class="link" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft">GitHub • Android</a>
       </article>
-      <article class="plat soon-plat">
-        <div class="st"><span class="dot wait"></span><b id="pl-win-st" data-i18n="pl_w_st">Скоро</b></div>
+      <article class="plat ready" id="plat-win">
+        <div class="st"><span class="dot"></span><b id="pl-win-st" data-i18n="pl_w_st">Доступно</b></div>
         <h3>Windows</h3>
-        <p data-i18n="pl_w_p">Тот же Mobilix для компьютера: установщик .exe, версии и моды, каталог. Первая сборка выйдет в ближайшие дни, кнопка загрузки на этой странице включится сама.</p>
-        <a class="link" id="pl-win" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases" data-i18n="pl_w_btn">Следить за выходом</a>
+        <p data-i18n="pl_w_p">Тот же Mobilix для компьютера: установщик .exe, Fabric, Forge, NeoForge и Quilt, каталог Modrinth и CurseForge, сборки, свои темы и игра по сети через ZeroTier. Windows 10 и 11.</p>
+        <a class="link" id="pl-win" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases/latest" data-i18n="pl_w_btn">Скачать .exe</a>
         <a class="link" href="https://github.com/Kumolix/Mobilix-Launcher-PC">GitHub • Windows</a>
       </article>
     </div>
@@ -160,6 +160,7 @@
     </div>
     <div class="fl small">
       <a href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases" data-i18n="f_all">Все версии Android</a>
+      <a href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases" data-i18n="f_allw">Все версии Windows</a>
       <a href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/issues" data-i18n="f_bug">Сообщить об ошибке</a>
       <a href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/blob/main/PRIVACY.md" data-i18n="f_priv">Конфиденциальность</a>
     </div>
