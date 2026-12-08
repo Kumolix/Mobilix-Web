@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T02:12:00Z",
+  "updated": "2026-12-08T18:39:20Z",
   "android": {
-    "downloads": 91,
+    "downloads": 93,
     "releases": [
       {
         "tag_name": "APK-1.9.8",
@@ -15,7 +15,7 @@
             "name": "Mobilix-launcher-v-1.9.8.apk",
             "size": 42221023,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.8/Mobilix-launcher-v-1.9.8.apk",
-            "download_count": 9
+            "download_count": 11
           }
         ]
       },
@@ -326,7 +326,7 @@
     ]
   },
   "win": {
-    "downloads": 1,
+    "downloads": 2,
     "releases": [
       {
         "tag_name": "V-1.2.0",
@@ -340,7 +340,7 @@
             "name": "Mobilix-Launcher-Setup.exe",
             "size": 23494144,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-PC/releases/download/V-1.2.0/Mobilix-Launcher-Setup.exe",
-            "download_count": 1
+            "download_count": 2
           }
         ]
       }
