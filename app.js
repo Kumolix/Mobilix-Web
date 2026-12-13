@@ -200,7 +200,7 @@ function load(){
   var t=0;r.forEach(function(x){(x.assets||[]).forEach(function(a){t+=a.download_count||0})});
   stats=t+(winTotal||0);renderDownloads();renderLog();
  }).catch(function(){
-  fetch("stats.json").then(function(r){return r.json()}).then(function(j){
+  fetch("https://raw.githubusercontent.com/Kumolix/Mobilix-Web/data/stats.json").then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return fetch("stats.json").then(function(r){return r.json()})}).then(function(j){
    rel.android=j.android&&j.android.releases||[];stats=(j.android&&j.android.downloads||0)+(j.win&&j.win.downloads||0);
    if(rel.win===null||!rel.win.length)rel.win=j.win&&j.win.releases||[];
    renderDownloads();renderLog();

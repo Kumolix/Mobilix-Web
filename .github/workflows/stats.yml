@@ -1,6 +1,6 @@
 name: Stats
 on:
-  schedule: [{cron: "17 */6 * * *"}]
+  schedule: [{cron: "17 3 * * *"}]
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,11 +20,22 @@ jobs:
             def slim: map({tag_name,name,published_at,html_url,body,draft,assets:(.assets|map({name,size,browser_download_url,download_count}))});
             {updated:(now|todate),
              android:{downloads:([$a[0][].assets[].download_count]|add // 0),releases:($a[0]|slim)},
-             win:{downloads:([$w[0][].assets[].download_count]|add // 0),releases:($w[0]|slim)}}' > stats.json
+             win:{downloads:([$w[0][].assets[].download_count]|add // 0),releases:($w[0]|slim)}}' > "$RUNNER_TEMP/stats.json"
           rm a.json w.json
-      - name: Закоммитить
+      - name: Записать в ветку data (она не публикуется на Pages, поэтому сайт не пересобирается)
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth=1 origin data
+            git checkout -q -B data FETCH_HEAD
+          else
+            git checkout -q --orphan data
+            git rm -rq --cached . ; git clean -fdq
+          fi
+          if [ -f stats.json ] && [ "$(jq -S 'del(.updated)' stats.json)" = "$(jq -S 'del(.updated)' "$RUNNER_TEMP/stats.json")" ]; then
+            echo "статистика не изменилась"; exit 0
+          fi
+          cp "$RUNNER_TEMP/stats.json" stats.json
           git add stats.json
-          git diff --cached --quiet || (git commit -m "stats" && git push)
+          git commit -qm "stats" && git push -q origin data
