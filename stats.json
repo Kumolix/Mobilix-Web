@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:27:48Z",
+  "updated": "2026-12-16T14:29:36Z",
   "android": {
     "downloads": 107,
     "releases": [
@@ -326,7 +326,7 @@
     ]
   },
   "win": {
-    "downloads": 3,
+    "downloads": 4,
     "releases": [
       {
         "tag_name": "V-1.2.0",
@@ -340,7 +340,7 @@
             "name": "Mobilix-Launcher-Setup.exe",
             "size": 23494144,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-PC/releases/download/V-1.2.0/Mobilix-Launcher-Setup.exe",
-            "download_count": 3
+            "download_count": 4
           }
         ]
       }
