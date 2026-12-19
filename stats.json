@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-18T09:43:17Z",
+  "updated": "2026-12-19T09:19:36Z",
   "android": {
-    "downloads": 112,
+    "downloads": 114,
     "releases": [
+      {
+        "tag_name": "APK-1.9.9",
+        "name": "Mobilix Launcher 1.9.9",
+        "published_at": "2026-12-18T18:04:58Z",
+        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/APK-1.9.9",
+        "body": "What's new\n- New interface styles: Minimal and Glass (Settings → Appearance)\n- Controls layout templates: Default, Minimal, PvP and your own\n- Account page with Offline / Ely.by / Microsoft tabs; change your skin from the launcher\n- Corelix: per-version bundles for many Minecraft versions, picked automatically\n- Import modpacks from a zip by folders (mods, resource packs, shaders, saves)\n- Game uses the area under the camera cutout by default\n- Smoother Settings and Downloads pages; tapping the open bottom tab returns to the main screen\n- Minecraft 26.1 / 26.2 fixes, links cleaned up (GitHub)\n",
+        "draft": false,
+        "assets": [
+          {
+            "name": "Mobilix-launcher-v-1.9.9.apk",
+            "size": 42330993,
+            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.9/Mobilix-launcher-v-1.9.9.apk",
+            "download_count": 5
+          }
+        ]
+      },
       {
         "tag_name": "APK-1.9.8",
         "name": "Mobilix Launcher 1.9.8",
@@ -304,22 +320,6 @@
             "size": 9767555,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.5.3/Mobilix-launcher-v-1.5.3.apk",
             "download_count": 1
-          }
-        ]
-      },
-      {
-        "tag_name": "AKP-1.7.0",
-        "name": "Mobilix Launcher 1.7.0",
-        "published_at": "2026-10-24T18:50:37Z",
-        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/AKP-1.7.0",
-        "body": "EN: What's new\n- Faster first launch: multi-threaded download (16 threads), can be turned off in Settings → Launcher\n- A warning before the first launch: downloading takes a few minutes\n- Fixed: the download no longer resets when the screen is rotated\n- Better support for older devices: the app now installs on 32-bit devices and explains clearly why the game cannot run there\n- Automatic GitHub releases for important versions\n\nRU: Что нового?\n- Быстрее первая загрузка: многопоточное скачивание (16 потоков), отключается в Настройки → Лаунчер\n- Предупреждение перед первым запуском: скачивание занимает несколько минут\n- Исправлено: загрузка больше не сбрасывается при повороте экрана\n- Лучше для старых устройств: приложение теперь устанавливается на 32-битные устройства и понятно объясняет, почему игра там не запустится\n- Автоматические релизы на GitHub для важных версий\n",
-        "draft": false,
-        "assets": [
-          {
-            "name": "Mobilix-launcher-v-1.7.0.apk",
-            "size": 9782305,
-            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/AKP-1.7.0/Mobilix-launcher-v-1.7.0.apk",
-            "download_count": 3
           }
         ]
       }
