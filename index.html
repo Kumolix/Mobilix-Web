@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mobilix: Minecraft Java на телефоне и ПК</title>
+<title>Mobilix: лаунчер Minecraft Java для Android и Windows</title>
 <meta name="description" content="Mobilix запускает Minecraft Java на Android без PojavLauncher и на Windows. Моды Modrinth и CurseForge, Fabric, Forge, NeoForge, Quilt, сборки, автопочинка вылетов, игра по сети с друзьями.">
-<meta property="og:title" content="Mobilix: Minecraft Java там, где вы">
+<meta property="og:title" content="Mobilix: лаунчер Minecraft Java">
 <meta property="og:description" content="Лаунчер Minecraft Java для Android и Windows. Моды, Fabric и Forge, сборки, автопочинка вылетов, игра по сети без настройки роутера.">
 <meta property="og:image" content="icon.png">
-<meta name="theme-color" content="#f3f6f4">
+<meta name="theme-color" content="#ffffff">
 <script>try{var t=localStorage.getItem("mx-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(t==="dark")document.querySelector('meta[name=theme-color]').content="#0a0d0c"}catch(e){}</script>
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,7 +23,7 @@
     <a class="brand" href="#top"><img src="favicon.png" alt="" width="34" height="34">Mobilix</a>
     <nav aria-label="Разделы" data-i18n-aria="nav_label">
       <a href="#features" data-i18n="nav_features">Возможности</a>
-      <a href="#platforms" data-i18n="nav_platforms">Платформы</a>
+      <a href="#shots" data-i18n="nav_shots">Скриншоты</a>
       <a href="#install" data-i18n="nav_install">Установка</a>
       <a href="#changes" data-i18n="nav_changes">Что нового</a>
       <a href="#faq" data-i18n="nav_faq">Вопросы</a>
@@ -38,78 +38,47 @@
 
 <main id="top">
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1 data-i18n="h1">Minecraft Java там, где вы</h1>
-      <p class="lead" data-i18n="lead">Mobilix запускает Minecraft Java на телефоне без PojavLauncher и на компьютере с Windows. Моды в два касания, сборки, игра с друзьями по сети без настройки роутера.</p>
-      <div class="cta" id="cta">
-        <a id="dl-android" class="btn primary" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/latest">
-          <span class="bt" data-i18n="dl_android">Скачать для Android</span>
-          <small id="dl-android-info" data-i18n="dl_android_fallback">APK с GitHub</small>
-        </a>
-        <a id="dl-win" class="btn ghost" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases/latest">
-          <span class="bt" data-i18n="dl_win">Скачать для Windows</span>
-          <small id="dl-win-info" data-i18n="dl_win_soon">Установщик .exe</small>
-        </a>
-      </div>
-      <p class="meta"><span data-i18n="req">Android 9 и новее, arm64 · Windows 10 и 11</span><span id="count" hidden></span></p>
+  <div class="wrap">
+    <h1 data-i18n="h1">Лаунчер Minecraft Java для Android и Windows</h1>
+    <p class="lead" data-i18n="lead">Версии игры, моды с Modrinth и CurseForge, сборки, игра с друзьями по сети. На телефоне работает сам, без PojavLauncher.</p>
+    <div class="cta" id="cta">
+      <a id="dl-android" class="btn primary" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/latest">
+        <span class="bt" data-i18n="dl_android">Скачать для Android</span>
+        <small id="dl-android-info" data-i18n="dl_android_fallback">APK с GitHub</small>
+      </a>
+      <a id="dl-win" class="btn" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases/latest">
+        <span class="bt" data-i18n="dl_win">Скачать для Windows</span>
+        <small id="dl-win-info" data-i18n="dl_win_soon">Установщик .exe</small>
+      </a>
     </div>
-
-    <div class="stage" aria-hidden="true">
-      <div class="win">
-        <div class="win-bar"><i></i><i></i><i></i><b>Mobilix</b></div>
-        <img class="win-shot" src="shots/pc1.jpg" width="1180" height="700" alt="">
-      </div>
-      <div class="phone"><img src="shots/1.jpg" width="460" height="899" alt=""></div>
-    </div>
+    <p class="meta"><span data-i18n="req">Android 9 и новее (arm64 или arm32) · Windows 10 и 11</span><span id="count" hidden></span></p>
+    <img class="hero-shot" src="shots/pc1.jpg" width="1180" height="700" alt="">
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <h2 class="t" data-i18n="feat_t">Что умеет Mobilix</h2>
-    <div class="bento" id="feats"></div>
-  </div>
-</section>
-
-<section id="platforms" class="night">
-  <div class="wrap">
-    <h2 class="t" data-i18n="pl_t">Один лаунчер, два экрана</h2>
-    <p class="sub" data-i18n="pl_sub">Оба приложения уже доступны: тот же стиль и привычки, отдельные сборки для телефона и для компьютера.</p>
-    <div class="plats">
-      <article class="plat ready">
-        <div class="st"><span class="dot"></span><b data-i18n="pl_a_st">Доступно</b></div>
-        <h3>Android</h3>
-        <p data-i18n="pl_a_p">Свой запуск Java 21 и 25, LWJGL и OpenGL поверх OpenGL ES, экранное управление. Работает на Android 9 и новее с процессором arm64.</p>
-        <a class="link" id="pl-android" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/latest" data-i18n="pl_a_btn">Скачать APK</a>
-        <a class="link" href="https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft">GitHub • Android</a>
-      </article>
-      <article class="plat ready" id="plat-win">
-        <div class="st"><span class="dot"></span><b id="pl-win-st" data-i18n="pl_w_st">Доступно</b></div>
-        <h3>Windows</h3>
-        <p data-i18n="pl_w_p">Тот же Mobilix для компьютера: установщик .exe, Fabric, Forge, NeoForge и Quilt, каталог Modrinth и CurseForge, сборки, свои темы и игра по сети через ZeroTier. Windows 10 и 11.</p>
-        <a class="link" id="pl-win" href="https://github.com/Kumolix/Mobilix-Launcher-PC/releases/latest" data-i18n="pl_w_btn">Скачать .exe</a>
-        <a class="link" href="https://github.com/Kumolix/Mobilix-Launcher-PC">GitHub • Windows</a>
-      </article>
-    </div>
+    <h2 class="t" data-i18n="feat_t">Что умеет</h2>
+    <dl class="feats" id="feats"></dl>
   </div>
 </section>
 
 <section id="shots" class="shots">
   <div class="wrap">
-    <h2 class="t" data-i18n="sh_t">Как выглядит на телефоне</h2>
+    <h2 class="t" data-i18n="sh_t">На телефоне</h2>
     <div class="row">
       <figure><div class="shot"><img src="shots/1.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh1">Главный экран</figcaption></figure>
       <figure><div class="shot"><img src="shots/2.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh2">Каталог модов</figcaption></figure>
-      <figure><div class="shot"><img src="shots/3.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh3">Быстрые настройки графики</figcaption></figure>
-      <figure><div class="shot"><img src="shots/4.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh4">Выбор версии игры</figcaption></figure>
+      <figure><div class="shot"><img src="shots/3.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh3">Настройки графики</figcaption></figure>
+      <figure><div class="shot"><img src="shots/4.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh4">Игра по сети</figcaption></figure>
+      <figure><div class="shot"><img src="shots/5.jpg" width="460" height="899" alt="" loading="lazy"></div><figcaption data-i18n="sh5">Свои темы</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section id="pcshots" class="shots">
   <div class="wrap">
-    <h2 class="t" data-i18n="pc_t">Как выглядит на компьютере</h2>
+    <h2 class="t" data-i18n="pc_t">На компьютере</h2>
     <div class="row wide">
       <figure><div class="shot"><img src="shots/pc1.jpg" width="1180" height="700" alt="" loading="lazy"></div><figcaption data-i18n="pc1">Главный экран</figcaption></figure>
       <figure><div class="shot"><img src="shots/pc2.jpg" width="1180" height="700" alt="" loading="lazy"></div><figcaption data-i18n="pc2">Версии: скачать, выбрать, удалить</figcaption></figure>
