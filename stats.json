@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-31T11:07:08Z",
+  "updated": "2027-01-01T11:13:52Z",
   "android": {
-    "downloads": 130,
+    "downloads": 132,
     "releases": [
+      {
+        "tag_name": "APK-2.0.0",
+        "name": "Mobilix Launcher 2.0.0",
+        "published_at": "2026-12-31T22:58:31Z",
+        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/APK-2.0.0",
+        "body": "What's new\n- Switch between Offline / Ely.by / Microsoft without signing out\n- Minecraft 26.3+ support (SDL3 shim, LWJGL 3.4 natives, Zink), isolated from older versions\n- Interface styles Minimal and Glass, controls layout templates, Corelix per-version bundles, zip import by folders\n- Sliding tabs with a content transition in all interface styles\n- Light blur instead of dimming behind small windows (Android 12+)\n- Mod auto-update keeps the old version when another mod still needs it\n- Closing the game from recent apps is no longer treated as a crash\n- \"Report a bug\" button in the crash window: copies a cleaned log and opens a GitHub issue\n",
+        "draft": false,
+        "assets": [
+          {
+            "name": "Mobilix-launcher-v-2.0.0.apk",
+            "size": 44845824,
+            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-2.0.0/Mobilix-launcher-v-2.0.0.apk",
+            "download_count": 1
+          }
+        ]
+      },
       {
         "tag_name": "APK-1.9.9",
         "name": "Mobilix Launcher 1.9.9",
@@ -15,7 +31,7 @@
             "name": "Mobilix-launcher-v-1.9.9.apk",
             "size": 42330993,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.9.9/Mobilix-launcher-v-1.9.9.apk",
-            "download_count": 19
+            "download_count": 21
           }
         ]
       },
@@ -306,27 +322,11 @@
             "download_count": 2
           }
         ]
-      },
-      {
-        "tag_name": "APK-1.5.3",
-        "name": "Mobilix Launcher v1.5.3",
-        "published_at": "2026-10-24T09:32:42Z",
-        "html_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/tag/APK-1.5.3",
-        "body": "EN: What's new? \r\nDebug\r\nRAM setting\r\nVersion deleting menu\r\n(Test) Work on Android 9-10\r\nRU: Что нового?\r\nИсправление багов\r\nНастройки ОЗУ\r\nВозможность удаления версий\r\n(Тестирование) Работа на Android 9 - 15",
-        "draft": false,
-        "assets": [
-          {
-            "name": "Mobilix-launcher-v-1.5.3.apk",
-            "size": 9767555,
-            "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-for-Minecraft/releases/download/APK-1.5.3/Mobilix-launcher-v-1.5.3.apk",
-            "download_count": 1
-          }
-        ]
       }
     ]
   },
   "win": {
-    "downloads": 5,
+    "downloads": 6,
     "releases": [
       {
         "tag_name": "V-1.2.0",
@@ -340,7 +340,7 @@
             "name": "Mobilix-Launcher-Setup.exe",
             "size": 23494144,
             "browser_download_url": "https://github.com/Kumolix/Mobilix-Launcher-PC/releases/download/V-1.2.0/Mobilix-Launcher-Setup.exe",
-            "download_count": 5
+            "download_count": 6
           }
         ]
       }
